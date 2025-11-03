@@ -1,7 +1,6 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import myImage from './assets/myImage.png';
 import AboutSection from './components/AboutSection';
-import ContactSection from './components/ContactSection';
 import Certificate from './components/Cerificate';
 import ProjectSection from './components/ProjectSection';
 import Hobby from './components/Hobby';
@@ -33,7 +32,7 @@ function App() {
               <li className="nav-item"><a className="nav-link" href="#projects">Projects</a></li>
               <li className="nav-item"><a className="nav-link" href="#certificates">Certificates</a></li>
               <li className="nav-item"><a className="nav-link" href="#hobbies">Hobbies</a></li>
-              <li className="nav-item"><a className="nav-link" href="#contact">Contact</a></li>
+              <li className="nav-item"><a className="nav-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfnmyfRJJiwIYZ7Z1hHIEVX4Re9bZWel1vH_2omMGRo6OZDYQ/viewform?usp=publish-editor">Contact</a></li>
             </ul>
           </div>
         </div>
@@ -75,12 +74,6 @@ function App() {
       <section id="hobbies" className="bg-light">
         <Hobby />
       </section>
-
-
-      <section id="contact">
-        <ContactSection />
-      </section>
-
 
       <footer className="bg-dark text-white text-center py-3">
         <p className="mb-0">
